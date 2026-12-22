@@ -1,0 +1,20 @@
+{
+  "name": "exception",
+  "package": "exception",
+  "version": "1.0.0",
+  "title": "مكتبة exception للغة APL",
+  "description": "مكتبة exception للغة APL. كلمات عربية للغة APL تلف حزمة exception.",
+  "entry": "exception_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "exception"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "exception"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-exception"
+}
